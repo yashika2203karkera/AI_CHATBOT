@@ -1,0 +1,106 @@
+{
+ "intents":[
+
+  {
+   "tag":"greeting",
+   "patterns":[
+    "hello",
+    "hi",
+    "good morning",
+    "good evening",
+    "hey"
+   ],
+   "responses":[
+    "Hello! Welcome to the AI College Helpdesk Chatbot. How can I assist you today?"
+   ]
+  },
+
+  {
+   "tag":"admission",
+   "patterns":[
+    "admissions",
+    "admission process",
+    "how to apply",
+    "how can i get admission"
+   ],
+   "responses":[
+    "admission process Sure! The admission process is simple: first, fill out the online application form. Next, submit your required documents. Depending on the course, you may have to appear for an entrance test or interview. Once all steps are complete, you will receive your admission confirmation."
+   ]
+  },
+
+  {
+   "tag":"fees",
+   "patterns":[
+    "fee structure",
+    "fees",
+    "course fee",
+    "tuition fee"
+   ],
+   "responses":[
+    "The fee structure differs depending on the program and department. Tuition fees, hostel charges, and other applicable fees are listed on the official college website. For specific details, you may contact the accounts or admissions office."
+   ]
+  },
+
+  {
+   "tag":"exam",
+   "patterns":[
+    "exam timetable",
+    "exam schedule",
+    "exam date",
+    "when are exams"
+   ],
+   "responses":[
+    "The exam timetable is published each semester on the college website. You can check the official portal or contact the examination office for details."
+   ]
+  },
+
+  {
+   "tag":"department",
+   "patterns":[
+    "departments",
+    "computer science department",
+    "how many departments"
+   ],
+   "responses":[
+    "Our college offers the following departments: Computer Science and Engineering, Electronics and Communication, Mechanical Engineering, Civil Engineering, and Management Studies."
+   ]
+  },
+
+  {
+   "tag":"library",
+   "patterns":[
+    "library timings",
+    "college library",
+    "when is library open"
+   ],
+   "responses":[
+    "The college library is open from 9:00 AM to 5:00 PM on working days. Students can access books, journals, and digital learning resources."
+   ]
+  },
+
+  {
+   "tag":"hostel",
+   "patterns":[
+    "hostel facilities",
+    "college hostel",
+    "is hostel available"
+   ],
+   "responses":[
+    "Yes, hostel facilities are available for both boys and girls. Students need to apply separately through the hostel administration office."
+   ]
+  },
+
+  {
+   "tag":"contact",
+   "patterns":[
+    "contact college",
+    "contact details",
+    "helpdesk number"
+   ],
+   "responses":[
+    "You can contact the college helpdesk at +91-9421572313 or email helpdesk@college.edu for assistance."
+   ]
+  }
+
+ ]
+}
